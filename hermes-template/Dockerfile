@@ -13,9 +13,9 @@
 # users through app passwords).
 #
 # Build it with `npm run templates:publish` — an Agent37 cloud build, no local
-# Docker needed. Pin note: this tag is the current hermes-base release; newer tags
+# Docker needed. Pin note: 2026.11.19a ships Hermes v0.23.1 (0.18.2 was in 2026.07.16a); newer tags
 # are listed at https://www.agent37.com/docs/agents-api/templates#build-on-the-hermes-base-image
-FROM ghcr.io/agent37-platform/hermes-base:2026.07.16a
+FROM ghcr.io/agent37-platform/hermes-base:2026.11.19a
 
 USER root
 
